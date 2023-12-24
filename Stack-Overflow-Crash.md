@@ -7,4 +7,5 @@
 > Be careful when adding mods that extensively make changes to Leveled Lists mid-save, since sudden and heavy changes to LLs during an ongoing game could potentially cause this crash.
 > Some early reports suggest the Reference Cap / Limit being at fault here. Run [this script](https://gist.github.com/aers/953a50c61b3028bce7e5376e8590abed) in FO4Edit with your full load order to check the reference count. If total reference count exceeds 2.1 million (2^21), start disabling mods with most references until you fall below this limit.
 > If all else fails, find the suspect through a binary search method, mentioned on the fourth page.
+
 Source: https://docs.google.com/document/d/17FzeIMJ256xE85XdjoPvv_Zi3C5uHeSTQh6wOZugs4c
