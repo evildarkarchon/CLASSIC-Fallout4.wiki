@@ -1,0 +1,1 @@
+There is very little information on the "Looks Menu Crash" other than that Looks Menu is the main suspect for causing the crash.
