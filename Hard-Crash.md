@@ -1,0 +1,1 @@
+A "Hard Crash" is when the game crashes in a fashion that usually brings up the Windows error dialog box (the one that says "Sending Crash Data to Microsoft" or something like that). These crashes are almost impossible to diagnose because of the lack of information since these crashes do not generate a crash log.
