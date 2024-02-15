@@ -1,0 +1,1 @@
+The main file for [Interior Navcut Fix](https://www.nexusmods.com/fallout4/mods/72904?tab=files) does not work for Linux and will CTD at some point. The no multithreading version in the Optional Files section will work on Linux. This file should be downloaded instead of the main file.
