@@ -1,0 +1,1 @@
+The NG update introduced a "new" archive format that the previous version of the game can not read without a script extender plugin. Make sure to download all the pre-NG ESMs and BA2s from the store you bought the game from and delete the free/updated CCs if you don't plan on using the [script extender plugin](https://www.nexusmods.com/fallout4/mods/81859?tab=files).
